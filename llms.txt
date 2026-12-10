@@ -1,0 +1,35 @@
+# Skribly Status
+
+> The state of the public Skribly sites, checked on a schedule, with the incidents we write up by hand.
+
+Whether the public Skribly sites answer, checked from a build of this page, and the incidents we write up by hand. Skribly is an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. It is a private, non-commercial project of five co-authors, now open source. Every page is also available in Polish under /pl/.
+
+## Pages
+
+- [Status of the Skribly sites](https://status.skribly.pl/): The state of the public Skribly sites, checked on a schedule, with a 90-day history and the incidents we write up by hand. Check whether a site is up. Polish: https://status.skribly.pl/pl/
+- [Incidents](https://status.skribly.pl/incidents/): Every incident of the public Skribly sites, written up by hand with its timeline, newest first. Polish: https://status.skribly.pl/pl/incydenty/
+- [Incidents as RSS](https://status.skribly.pl/feed.xml): Skribly status: incidents. Polish: https://status.skribly.pl/pl/feed.xml
+- [Incidents as JSON Feed](https://status.skribly.pl/feed.json): Skribly status: incidents. Polish: https://status.skribly.pl/pl/feed.json
+
+## History
+
+- [History of skribly.pl](https://status.skribly.pl/history/website/): The checks of skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/website/
+- [History of docs.skribly.pl](https://status.skribly.pl/history/docs/): The checks of docs.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/docs/
+- [History of ui.skribly.pl](https://status.skribly.pl/history/ui/): The checks of ui.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/ui/
+- [History of agent.skribly.pl](https://status.skribly.pl/history/agent/): The checks of agent.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/agent/
+- [History of projects.skribly.pl](https://status.skribly.pl/history/projects/): The checks of projects.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/projects/
+- [History of newsletter.skribly.pl](https://status.skribly.pl/history/newsletter/): The checks of newsletter.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/newsletter/
+- [History of trust.skribly.pl](https://status.skribly.pl/history/trust/): The checks of trust.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/trust/
+- [History of tools.skribly.pl](https://status.skribly.pl/history/tools/): The checks of tools.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/tools/
+- [History of dc.skribly.pl](https://status.skribly.pl/history/dc/): The checks of dc.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/dc/
+- [History of status.skribly.pl](https://status.skribly.pl/history/status/): The checks of status.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/status/
+
+## Incidents
+
+- [Rehearsal of the status page](https://status.skribly.pl/incidents/status-page-rehearsal/): A drill that shows how an incident reads on this page. No service was affected. Polish: https://status.skribly.pl/pl/incydenty/proba-strony-statusu/
+
+## Optional
+
+- [skribly.pl](https://skribly.pl/llms.txt): the index of the whole Skribly ecosystem for language models.
+- [docs.skribly.pl](https://docs.skribly.pl/llms.txt): the documentation of the Skribly products for language models.
+- [Licences](https://status.skribly.pl/licenses/): The open source software and fonts that this site ships, each with its licence and its licence text. Polish: https://status.skribly.pl/pl/licencje/

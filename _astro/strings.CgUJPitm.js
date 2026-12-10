@@ -21,6 +21,7 @@ var e = {
 		newsletterEmail: `E-mail address`,
 		newsletterSubmit: `Subscribe`,
 		newsletterHint: `You confirm the topics and your consent on the newsletter site.`,
+		newsletterPrivacy: `Newsletter privacy`,
 		supportMenu: `Support`,
 		supportLead: `Like Skribly? Support development`,
 		supportNewTab: `opens in a new tab`,
@@ -86,6 +87,8 @@ var e = {
 		products: `Ecosystem`,
 		wcag: `Built to WCAG 2.2 AA as a target.`,
 		accessibility: `Accessibility`,
+		privacy: `Privacy`,
+		security: `Security`,
 		licences: `Licences`,
 		licencesTitle: `Third-party licences`,
 		licencesLead: `The software and fonts this site ships, each with its licence and the text its authors ask us to keep.`,
@@ -115,7 +118,11 @@ var e = {
 		aiGenerated: `AI generated`,
 		aiModel: `Model`,
 		aiProvider: `Provider`,
-		aiSent: `What is sent`
+		aiSent: `What is sent`,
+		askEmail: `Your e-mail (optional)`,
+		askEmailHint: `Leave it if you want an answer. It is used only to reply.`,
+		askSent: `Sent. The team reads every question and answers by e-mail when an address was left.`,
+		askPrivacy: `Your question, the name of this site and the e-mail you leave go to the Skribly team by e-mail and are kept only in that inbox. Leave out passwords and data you do not want to share.`
 	},
 	pl: {
 		skip: `Przejdź do treści`,
@@ -139,6 +146,7 @@ var e = {
 		newsletterEmail: `Adres e-mail`,
 		newsletterSubmit: `Zapisz się`,
 		newsletterHint: `Tematy i zgodę potwierdzasz na stronie newslettera.`,
+		newsletterPrivacy: `Prywatność newslettera`,
 		supportMenu: `Wesprzyj`,
 		supportLead: `Podoba Ci się Skribly? Wesprzyj rozwój`,
 		supportNewTab: `otwiera się w nowej karcie`,
@@ -204,6 +212,8 @@ var e = {
 		products: `Ekosystem`,
 		wcag: `Budujemy z celem WCAG 2.2 AA.`,
 		accessibility: `Dostępność`,
+		privacy: `Prywatność`,
+		security: `Bezpieczeństwo`,
 		licences: `Licencje`,
 		licencesTitle: `Licencje oprogramowania firm trzecich`,
 		licencesLead: `Oprogramowanie i fonty, które ta strona dostarcza, każde z licencją i tekstem, który autorzy proszą zachować.`,
@@ -233,7 +243,11 @@ var e = {
 		aiGenerated: `Wygenerowane przez AI`,
 		aiModel: `Model`,
 		aiProvider: `Dostawca`,
-		aiSent: `Co jest wysyłane`
+		aiSent: `Co jest wysyłane`,
+		askEmail: `Twój e-mail (opcjonalnie)`,
+		askEmailHint: `Podaj go, jeśli chcesz dostać odpowiedź. Służy tylko do odpowiedzi.`,
+		askSent: `Wysłane. Zespół czyta każde pytanie i odpowiada e-mailem, gdy podano adres.`,
+		askPrivacy: `Pytanie, nazwa tej strony i podany e-mail trafiają e-mailem do zespołu Skribly i zostają tylko w tej skrzynce. Nie wpisuj haseł ani danych, których nie chcesz udostępniać.`
 	}
 };
 function t(t, n = {}) {
