@@ -122,8 +122,14 @@ function f(e, t, n, { doc: r = e.ownerDocument } = {}) {
 		}
 		_.append(C);
 	}
-	_.append(x), o.append(f, h, ...S ? [] : [u(r, t, n)], l(r, `p`, `sk-assistant__privacy`, n.privacyNote), g, _), e.append(a, o);
-	let w = null, T = null, E = (e, t, i = []) => {
+	_.append(x);
+	let w = l(r, `p`, `sk-assistant__privacy`, n.privacyNote);
+	if (S && t.sentHref) {
+		let e = l(r, `a`, `sk-assistant__privacy-link`, n.whatIsSent);
+		e.href = t.sentHref, w.append(` `, e);
+	}
+	o.append(f, h, ...S ? [] : [u(r, t, n)], w, g, _), e.append(a, o);
+	let T = null, E = null, D = (e, t, i = []) => {
 		let a = l(r, `div`, `sk-assistant__message`);
 		if (a.append(l(r, `strong`, `sk-assistant__who`, e), l(r, `p`, `sk-assistant__text`, t)), i.length) {
 			let e = l(r, `ul`, `sk-assistant__sources`);
@@ -135,44 +141,44 @@ function f(e, t, n, { doc: r = e.ownerDocument } = {}) {
 			a.append(e);
 		}
 		h.append(a), h.scrollTop = h.scrollHeight;
-	}, D = () => {
-		o.open || (w = r.activeElement, o.showModal(), b.focus());
 	}, O = () => {
-		T?.abort(), T = null, o.close();
+		o.open || (T = r.activeElement, o.showModal(), b.focus());
+	}, k = () => {
+		E?.abort(), E = null, o.close();
 	};
-	return a.addEventListener(`click`, D), m.addEventListener(`click`, O), o.addEventListener(`keydown`, (e) => {
-		e.key === `Escape` && (e.preventDefault(), O());
+	return a.addEventListener(`click`, O), m.addEventListener(`click`, k), o.addEventListener(`keydown`, (e) => {
+		e.key === `Escape` && (e.preventDefault(), k());
 	}), o.addEventListener(`click`, (e) => {
-		e.target === o && O();
+		e.target === o && k();
 	}), o.addEventListener(`close`, () => {
-		T?.abort(), T = null, x.removeAttribute(`aria-disabled`), g.textContent = ``, w instanceof HTMLElement && w !== r.body ? w.focus() : a.focus();
+		E?.abort(), E = null, x.removeAttribute(`aria-disabled`), g.textContent = ``, T instanceof HTMLElement && T !== r.body ? T.focus() : a.focus();
 	}), _.addEventListener(`submit`, (e) => {
-		if (e.preventDefault(), T) return;
+		if (e.preventDefault(), E) return;
 		let r = b.value.trim();
 		if (!r) {
 			g.textContent = n.emptyQuestion, b.setAttribute(`aria-invalid`, `true`), b.focus();
 			return;
 		}
-		b.removeAttribute(`aria-invalid`), E(n.you, r), b.value = ``, g.textContent = n.sending, x.setAttribute(`aria-disabled`, `true`);
+		b.removeAttribute(`aria-invalid`), D(n.you, r), b.value = ``, g.textContent = n.sending, x.setAttribute(`aria-disabled`, `true`);
 		let i = new AbortController();
-		T = i, (async () => {
+		E = i, (async () => {
 			try {
 				let e = C?.value.trim() ?? ``, a = await t.ask(r, {
 					signal: i.signal,
 					...e === `` ? {} : { email: e }
 				});
-				if (T !== i) return;
-				T = null, x.removeAttribute(`aria-disabled`), g.textContent = ``, E(n.assistant, a.text, a.sources);
+				if (E !== i) return;
+				E = null, x.removeAttribute(`aria-disabled`), g.textContent = ``, D(n.assistant, a.text, a.sources);
 			} catch {
-				if (T !== i) return;
-				T = null, x.removeAttribute(`aria-disabled`), g.textContent = n.error, b.value = r, b.focus();
+				if (E !== i) return;
+				E = null, x.removeAttribute(`aria-disabled`), g.textContent = n.error, b.value = r, b.focus();
 			}
 		})();
 	}), {
 		button: a,
 		dialog: o,
 		destroy() {
-			T?.abort(), a.remove(), o.remove();
+			E?.abort(), a.remove(), o.remove();
 		}
 	};
 }
