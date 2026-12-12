@@ -24,6 +24,10 @@ Whether the public Skribly sites answer, checked from a build of this page, and 
 - [History of dc.skribly.pl](https://status.skribly.pl/history/dc/): The checks of dc.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/dc/
 - [History of skills.skribly.pl](https://status.skribly.pl/history/skills/): The checks of skills.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/skills/
 - [History of status.skribly.pl](https://status.skribly.pl/history/status/): The checks of status.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/status/
+- [History of tracker.skribly.pl](https://status.skribly.pl/history/tracker/): The checks of tracker.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/tracker/
+- [History of id.skribly.pl](https://status.skribly.pl/history/id/): The checks of id.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/id/
+- [History of hub.skribly.pl](https://status.skribly.pl/history/hub/): The checks of hub.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/hub/
+- [History of api.skribly.pl](https://status.skribly.pl/history/api/): The checks of api.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/api/
 
 ## Incidents
 
