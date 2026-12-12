@@ -22,6 +22,7 @@ Whether the public Skribly sites answer, checked from a build of this page, and 
 - [History of trust.skribly.pl](https://status.skribly.pl/history/trust/): The checks of trust.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/trust/
 - [History of tools.skribly.pl](https://status.skribly.pl/history/tools/): The checks of tools.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/tools/
 - [History of dc.skribly.pl](https://status.skribly.pl/history/dc/): The checks of dc.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/dc/
+- [History of skills.skribly.pl](https://status.skribly.pl/history/skills/): The checks of skills.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/skills/
 - [History of status.skribly.pl](https://status.skribly.pl/history/status/): The checks of status.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/status/
 
 ## Incidents
