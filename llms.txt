@@ -30,6 +30,11 @@ Whether the public Skribly sites answer, checked from a build of this page, and 
 - [History of api.skribly.pl](https://status.skribly.pl/history/api/): The checks of api.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/api/
 - [History of lex.skribly.pl](https://status.skribly.pl/history/lex/): The checks of lex.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/lex/
 - [History of recruitscout.skribly.pl](https://status.skribly.pl/history/recruitscout/): The checks of recruitscout.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/recruitscout/
+- [History of help.skribly.pl](https://status.skribly.pl/history/help/): The checks of help.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/help/
+- [History of blog.skribly.pl](https://status.skribly.pl/history/blog/): The checks of blog.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/blog/
+- [History of venue.skribly.pl](https://status.skribly.pl/history/venue/): The checks of venue.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/venue/
+- [History of som.skribly.pl](https://status.skribly.pl/history/som/): The checks of som.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/som/
+- [History of archive.skribly.pl](https://status.skribly.pl/history/archive/): The checks of archive.skribly.pl recorded so far, up to the last 90 days, by day: how often it answered and the worst state of each day. Polish: https://status.skribly.pl/pl/historia/archive/
 
 ## Incidents
 
