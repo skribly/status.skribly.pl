@@ -43,6 +43,7 @@ Whether the public Skribly sites answer, checked from a build of this page, and 
 
 ## Optional
 
+- [Status index](https://status.skribly.pl/mcp/index.json): the state of every site at the last check and every incident as JSON, in both languages.
 - [skribly.pl](https://skribly.pl/llms.txt): the index of the whole Skribly ecosystem for language models.
 - [docs.skribly.pl](https://docs.skribly.pl/llms.txt): the documentation of the Skribly products for language models.
 - [Licences](https://status.skribly.pl/licenses/): The open source software and fonts that this site ships, each with its licence and its licence text. Polish: https://status.skribly.pl/pl/licencje/

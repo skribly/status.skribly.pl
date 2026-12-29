@@ -1,0 +1,246 @@
+{
+  "generated": "at build",
+  "site": "https://status.skribly.pl",
+  "overall": "up",
+  "checkedAt": "2026-12-29T11:07:30.232Z",
+  "sites": [
+    {
+      "id": "website",
+      "name": "skribly.pl",
+      "url": "https://skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 296,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "docs",
+      "name": "docs.skribly.pl",
+      "url": "https://docs.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 135,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "ui",
+      "name": "ui.skribly.pl",
+      "url": "https://ui.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 164,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "agent",
+      "name": "agent.skribly.pl",
+      "url": "https://agent.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 169,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "projects",
+      "name": "projects.skribly.pl",
+      "url": "https://projects.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 252,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "newsletter",
+      "name": "newsletter.skribly.pl",
+      "url": "https://newsletter.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 291,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "trust",
+      "name": "trust.skribly.pl",
+      "url": "https://trust.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 362,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "tools",
+      "name": "tools.skribly.pl",
+      "url": "https://tools.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 374,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "dc",
+      "name": "dc.skribly.pl",
+      "url": "https://dc.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 440,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "skills",
+      "name": "skills.skribly.pl",
+      "url": "https://skills.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 417,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "status",
+      "name": "status.skribly.pl",
+      "url": "https://status.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 440,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "tracker",
+      "name": "tracker.skribly.pl",
+      "url": "https://tracker.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 912,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "id",
+      "name": "id.skribly.pl",
+      "url": "https://id.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 633,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "hub",
+      "name": "hub.skribly.pl",
+      "url": "https://hub.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 699,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "api",
+      "name": "api.skribly.pl",
+      "url": "https://api.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 675,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "lex",
+      "name": "lex.skribly.pl",
+      "url": "https://lex.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 764,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "recruitscout",
+      "name": "recruitscout.skribly.pl",
+      "url": "https://recruitscout.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 813,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "help",
+      "name": "help.skribly.pl",
+      "url": "https://help.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 806,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "blog",
+      "name": "blog.skribly.pl",
+      "url": "https://blog.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 845,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "venue",
+      "name": "venue.skribly.pl",
+      "url": "https://venue.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 1054,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "som",
+      "name": "som.skribly.pl",
+      "url": "https://som.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 1165,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "archive",
+      "name": "archive.skribly.pl",
+      "url": "https://archive.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 1088,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    },
+    {
+      "id": "mcp",
+      "name": "mcp.skribly.pl",
+      "url": "https://mcp.skribly.pl/.well-known/oauth-protected-resource",
+      "state": "planned",
+      "status": null,
+      "ms": null,
+      "checkedAt": null
+    },
+    {
+      "id": "feedback",
+      "name": "feedback.skribly.pl",
+      "url": "https://feedback.skribly.pl/",
+      "state": "up",
+      "status": 200,
+      "ms": 1044,
+      "checkedAt": "2026-12-29T11:07:30.232Z"
+    }
+  ],
+  "incidents": [
+    {
+      "lang": "en",
+      "slug": "status-page-rehearsal",
+      "title": "Rehearsal of the status page",
+      "summary": "A drill that shows how an incident reads on this page. No service was affected.",
+      "url": "https://status.skribly.pl/incidents/status-page-rehearsal/",
+      "publishedAt": "2026-11-11T00:00:00.000Z",
+      "updatedAt": "2026-11-11T00:00:00.000Z",
+      "markdown": "This is a rehearsal, not an incident. No Skribly service was affected. It shows how an incident reads here, and it is removed once the first real incident has been written up.\n\n# Timeline\n\n- **08:00 UTC, Investigating.** What we saw: the symptom, and which sites it touches.\n- **08:20 UTC, Identified.** What we found to be the cause.\n- **08:40 UTC, Monitoring.** What we changed, and what we are watching.\n- **09:00 UTC, Resolved.** The sites answer again. A short note on what happens next.\n\n# How an incident is written\n\nAn incident is one Markdown file per language under `status/src/content/incidents/`. The newest update goes at the bottom of the timeline and the summary says where things stand now."
+    },
+    {
+      "lang": "pl",
+      "slug": "proba-strony-statusu",
+      "title": "Próba strony statusu",
+      "summary": "Ćwiczenie pokazujące, jak incydent wygląda na tej stronie. Żadna usługa nie została dotknięta.",
+      "url": "https://status.skribly.pl/pl/incydenty/proba-strony-statusu/",
+      "publishedAt": "2026-11-11T00:00:00.000Z",
+      "updatedAt": "2026-11-11T00:00:00.000Z",
+      "markdown": "To próba, a nie incydent. Żadna usługa Skribly nie została dotknięta. Pokazuje, jak incydent wygląda na tej stronie, i zniknie po opisaniu pierwszego prawdziwego incydentu.\n\n# Oś czasu\n\n- **08:00 UTC, Badamy.** Co zobaczyliśmy: objaw i których stron dotyczy.\n- **08:20 UTC, Znaleziono przyczynę.** Co okazało się przyczyną.\n- **08:40 UTC, Obserwujemy.** Co zmieniliśmy i co obserwujemy.\n- **09:00 UTC, Rozwiązane.** Strony znów odpowiadają. Krótka uwaga o tym, co dalej.\n\n# Jak pisze się incydent\n\nIncydent to jeden plik Markdown na język w `status/src/content/incidents/`. Najnowsza aktualizacja trafia na koniec osi czasu, a streszczenie mówi, jak sprawy stoją teraz."
+    }
+  ]
+}

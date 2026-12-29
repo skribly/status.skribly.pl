@@ -1,0 +1,13 @@
+{
+  "id": "status",
+  "name": "Skribly Status",
+  "version": "0.1.0",
+  "description": "The state of the public Skribly sites, checked on a schedule, with the incidents we write up by hand.",
+  "baseUrl": "https://status.skribly.pl",
+  "links": [
+    {
+      "rel": "mcp-index",
+      "href": "https://status.skribly.pl/mcp/index.json"
+    }
+  ]
+}
