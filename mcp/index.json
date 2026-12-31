@@ -2,7 +2,7 @@
   "generated": "at build",
   "site": "https://status.skribly.pl",
   "overall": "up",
-  "checkedAt": "2026-12-31T03:28:50.402Z",
+  "checkedAt": "2026-12-31T04:07:38.357Z",
   "sites": [
     {
       "id": "website",
@@ -10,8 +10,8 @@
       "url": "https://skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 422,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 391,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "docs",
@@ -19,8 +19,8 @@
       "url": "https://docs.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 442,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 231,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "ui",
@@ -28,8 +28,8 @@
       "url": "https://ui.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 344,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 229,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "agent",
@@ -37,8 +37,8 @@
       "url": "https://agent.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 283,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 225,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "projects",
@@ -46,8 +46,8 @@
       "url": "https://projects.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 277,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 236,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "newsletter",
@@ -55,8 +55,8 @@
       "url": "https://newsletter.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 340,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 244,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "trust",
@@ -64,8 +64,8 @@
       "url": "https://trust.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 428,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 233,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "tools",
@@ -73,8 +73,8 @@
       "url": "https://tools.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 340,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 233,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "dc",
@@ -82,8 +82,8 @@
       "url": "https://dc.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 448,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 277,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "skills",
@@ -91,8 +91,8 @@
       "url": "https://skills.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 413,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 264,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "status",
@@ -100,8 +100,8 @@
       "url": "https://status.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 467,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 267,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "tracker",
@@ -109,8 +109,8 @@
       "url": "https://tracker.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 711,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 808,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "id",
@@ -118,8 +118,8 @@
       "url": "https://id.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 417,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 458,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "hub",
@@ -127,8 +127,8 @@
       "url": "https://hub.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 488,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 597,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "api",
@@ -136,8 +136,8 @@
       "url": "https://api.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 399,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 516,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "lex",
@@ -145,8 +145,8 @@
       "url": "https://lex.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 376,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 576,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "recruitscout",
@@ -154,8 +154,8 @@
       "url": "https://recruitscout.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 503,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 679,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "help",
@@ -163,8 +163,8 @@
       "url": "https://help.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 376,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 615,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "blog",
@@ -172,8 +172,8 @@
       "url": "https://blog.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 367,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 599,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "venue",
@@ -181,8 +181,8 @@
       "url": "https://venue.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 680,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 993,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "som",
@@ -190,8 +190,8 @@
       "url": "https://som.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 641,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 877,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "archive",
@@ -199,8 +199,8 @@
       "url": "https://archive.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 792,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 949,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     },
     {
       "id": "mcp",
@@ -217,8 +217,8 @@
       "url": "https://feedback.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 1469,
-      "checkedAt": "2026-12-31T03:28:50.402Z"
+      "ms": 961,
+      "checkedAt": "2026-12-31T04:07:38.357Z"
     }
   ],
   "incidents": [
