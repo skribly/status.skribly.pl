@@ -2,7 +2,7 @@
   "generated": "at build",
   "site": "https://status.skribly.pl",
   "overall": "up",
-  "checkedAt": "2027-01-01T20:07:45.247Z",
+  "checkedAt": "2027-01-01T22:07:39.085Z",
   "sites": [
     {
       "id": "website",
@@ -10,8 +10,8 @@
       "url": "https://skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 297,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 353,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -20,8 +20,8 @@
       "url": "https://docs.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 267,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 323,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -30,8 +30,8 @@
       "url": "https://ui.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 178,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 172,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -40,8 +40,8 @@
       "url": "https://agent.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 295,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 268,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -50,8 +50,8 @@
       "url": "https://projects.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 285,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 313,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -60,8 +60,8 @@
       "url": "https://newsletter.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 197,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 384,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://newsletter-api.skribly.pl/api/v1/health/",
         "status": 200
@@ -73,8 +73,8 @@
       "url": "https://trust.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 198,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 238,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -83,8 +83,8 @@
       "url": "https://tools.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 194,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 213,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -93,8 +93,8 @@
       "url": "https://dc.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 219,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 258,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -103,8 +103,8 @@
       "url": "https://skills.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 232,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 236,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -113,8 +113,8 @@
       "url": "https://status.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 407,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 257,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -123,8 +123,8 @@
       "url": "https://tracker.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 705,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 826,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://tracker.skribly.pl/healthz",
         "status": 200
@@ -136,8 +136,8 @@
       "url": "https://id.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 306,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 490,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://id.skribly.pl/.well-known/openid-configuration",
         "status": 200
@@ -149,8 +149,8 @@
       "url": "https://hub.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 456,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 634,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://hub.skribly.pl/healthz",
         "status": 200
@@ -162,8 +162,8 @@
       "url": "https://api.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 301,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 551,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -172,8 +172,8 @@
       "url": "https://lex.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 451,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 545,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -182,8 +182,8 @@
       "url": "https://recruitscout.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 755,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 781,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://recruitscout.skribly.pl/healthz",
         "status": 200
@@ -195,8 +195,8 @@
       "url": "https://help.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 438,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 583,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -205,8 +205,8 @@
       "url": "https://blog.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 550,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 669,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -215,8 +215,8 @@
       "url": "https://venue.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 733,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 830,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -225,8 +225,8 @@
       "url": "https://venue-app.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 595,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 674,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://venue-app.skribly.pl/healthz",
         "status": 200
@@ -238,8 +238,8 @@
       "url": "https://som.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 785,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 925,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -248,8 +248,8 @@
       "url": "https://som-app.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 779,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 830,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://som-app.skribly.pl/healthz",
         "status": 200
@@ -261,8 +261,8 @@
       "url": "https://archive.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 952,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 882,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": null
     },
     {
@@ -271,8 +271,8 @@
       "url": "https://archive-app.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 761,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 810,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://archive-app.skribly.pl/healthz",
         "status": 200
@@ -284,8 +284,8 @@
       "url": "https://mcp.skribly.pl/.well-known/oauth-protected-resource",
       "state": "up",
       "status": 200,
-      "ms": 606,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 768,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://mcp.skribly.pl/readyz",
         "status": 200
@@ -297,8 +297,8 @@
       "url": "https://feedback.skribly.pl/",
       "state": "up",
       "status": 200,
-      "ms": 944,
-      "checkedAt": "2027-01-01T20:07:45.247Z",
+      "ms": 943,
+      "checkedAt": "2027-01-01T22:07:39.085Z",
       "app": {
         "url": "https://feedback.skribly.pl/api/v1/roadmap",
         "status": 200
